@@ -1,0 +1,25 @@
+{
+  "name": "casefile-timeline-toolkit",
+  "version": "0.1.0",
+  "description": "A dependency-free JavaScript toolkit for validating evidence timelines and travel-time constraints.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:coverage": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "timeline",
+    "evidence",
+    "investigation",
+    "temporal-data",
+    "validation"
+  ],
+  "license": "MIT"
+}
